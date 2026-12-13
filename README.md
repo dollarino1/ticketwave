@@ -1,8 +1,6 @@
 # TicketWave
 
-A concert-ticket platform built as Go microservices. It exists to learn how real
-backends are built, so the business rules are deliberately thin and the engineering
-around them is not: transactions, sagas, an outbox, Kafka, auth, rate limiting, a live
+A concert-ticket platform built as Go microservices. Transactions, sagas, an outbox, Kafka, auth, rate limiting, a live
 seat map, containers and CI.
 
 Three rules force all the interesting parts:
